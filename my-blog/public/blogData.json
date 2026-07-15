@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "15 Heart-Healthy Snacks for Weight Loss",
+    "description": "These snacks are not healthy and delicious, they also include at least 3 grams of fiber per serving from ingredients like fruits,whole grains,legumes and nuts...",
+    "date": "2025-07-15",
+    "image": "images/post1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Gemini API-Simple integration",
+    "description": "Build with the latest models from google deep mind.Quickley integrate AI models with a gemini API key.",
+    "date": "2025-04-14",
+    "image": "images/post2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Is it a good time to be a Software Enginner?",
+    "description": "AI maybe rewriting rules of software development, but it hasn't erased te thrill of being a programmer.",
+    "date": "2025-09-14",
+    "image": "images/post3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "The best AI tools you can use Right Now",
+    "description": "Cursor and Claude Code are among the options worth your time.AI-powered tools are rapidly evolving.",
+    "date": "2025-09-14",
+    "image": "images/post4.jpg"
+  }
+]
+
+
